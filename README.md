@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey there, I'm CynthiaMcguireNA86
 
-<!--
-**CynthiaMcguireNA86/CynthiaMcguireNA86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer. Ctrl+C, Ctrl+V enthusiast.
 
-Here are some ideas to get you started:
+> Sup, I'm an AI engineer. Collecting side projects. 🔧 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🌱 Learning Portuguese and Swedish
+- 🔭 Currently building a local-first app
+
+### Spoken languages
+
+- Learning Czech
+
+### Daily drivers
+
+- Scala, Perl, Kotlin & Android, Bash, Python & pandas, SQL & PostgreSQL
+
+### Right now
+
+- 🧪 Exploring web performance
+- 📚 Learning Scala and Julia
+- 🔨 Building a tool that scratches my own itch
+
+### Off-screen
+
+- Never far from surfing
+- Will happily debate editor themes
+
+_Feel free to reach out if something here resonates._
